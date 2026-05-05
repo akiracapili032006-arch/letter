@@ -1,0 +1,28 @@
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffd6e8, #ffeef5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: Georgia, serif;
+}
+
+.letter {
+  max-width: 700px;
+  background: #808080;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(180, 70, 110, 0.2);
+  border: 2px solid #ffc2d6;
+}
+
+h1 {
+  color: #d6336c;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #5c3b45;
+}
